@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c1i00ixnbr72h"]
+
+[ext_resource type="Script" uid="uid://dpq4o6hvq2dvl" path="res://bullet.gd" id="1_v7oki"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nr1sk"]
+size = Vector2(16, 16)
+
+[node name="bullet" type="Area2D" unique_id=1863335168]
+script = ExtResource("1_v7oki")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=157438524]
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1680712312]
+shape = SubResource("RectangleShape2D_nr1sk")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
