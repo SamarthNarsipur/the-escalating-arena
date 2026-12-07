@@ -11,6 +11,7 @@ func _process(delta):
 func _on_area_entered(area):
 	if area.is_in_group("enemies"):
 		spawn_explosion(area.position)
+		Sfx.play_explosion()
 		get_parent().add_score(100)
 		get_parent().add_shake(6.0 + get_parent().crank_level)
 		area.queue_free()

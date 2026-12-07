@@ -15,6 +15,10 @@ run/main_scene="uid://b7uyf0dt86hst"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Sfx="*uid://b5lystk17a6ge"
+
 [display]
 
 window/size/viewport_width=1920
@@ -28,6 +32,8 @@ window/stretch/mode="canvas_items"
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.03529412, 0.03529412, 0.07058824, 1)

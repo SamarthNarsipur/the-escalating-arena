@@ -19,6 +19,7 @@ size = Vector2(40, 1080)
 size = Vector2(40, 1080)
 
 [node name="Arena" type="Node2D" unique_id=1066853489]
+process_mode = 3
 script = ExtResource("1_444vf")
 
 [node name="player" type="CharacterBody2D" parent="." unique_id=710731035]
